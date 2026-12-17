@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Models & Large Artifacts
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+wandb/
+runs/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
